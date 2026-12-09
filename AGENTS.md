@@ -1,0 +1,26 @@
+# AGENTS.md — SigmaOS-memtester
+
+## Build & Test
+
+```sh
+cargo build
+cargo test
+cargo clippy --all-targets -- -D warnings
+cargo fmt --check
+```
+
+## Rules
+
+- No unsafe code (`#![forbid(unsafe_code)]`).
+- No hardcoded secrets — env vars or secret manager only.
+- GPL-3.0-or-later. SigmaOS identity only.
+- Single `main` branch; tests follow AAA pattern.
+- Component manifest: `COMPONENT.toml`. Interconnect: `tools-sigmaos.sh`.
+- NO DEMO & NO STUB — real working code only.
+
+## Component notes
+
+- memtester(8)-compatible: `memtester <size>[b|k|m|g] [loops]` allocates
+  the buffer and runs 8 pattern tests (stuckaddr, incremental, xor, sub,
+  mul, div, mod, random) with write/verify/write/verify passes.
+- Failures report word offset + expected/actual hex, like upstream.

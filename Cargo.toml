@@ -1,13 +1,13 @@
 [package]
-name = "sigmaos_memtester"
+name = "sigmaos-memtester"
 version = "0.1.0"
 edition = "2021"
 rust-version = "1.75"
 authors = ["SigmaOS Contributors"]
-description = "SigmaOS component: SigmaOS-memtester"
+description = "memtester(8)-compatible memory test (pattern walks over allocated RAM)"
 repository = "https://github.com/AaryanSinghChauhan09/SigmaOS-memtester"
 license = "GPL-3.0-or-later"
-keywords = ["sigmaos", "os", "systems"]
+keywords = ["sigmaos", "os", "systems", "memtester", "memory"]
 categories = ["os"]
 publish = false
 
@@ -16,9 +16,12 @@ name = "sigmaos_memtester_lib"
 path = "src/lib.rs"
 crate-type = ["rlib"]
 
+[[bin]]
+name = "memtester"
+path = "src/main.rs"
+
 [dependencies]
 thiserror = "1.0"
-log = "0.4"
 
 [dev-dependencies]
 pretty_assertions = "1.4"

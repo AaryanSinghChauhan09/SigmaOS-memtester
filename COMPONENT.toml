@@ -1,17 +1,17 @@
 [component]
 name = "SigmaOS-memtester"
 tier = 2
-stability = "scaffold"
+stability = "stable"
 language = "rust"
 license = "GPL-3.0-or-later"
 description = "memtester(8)-compatible memory test"
 upstream = []
 
 [contract]
-provides = ["component"]
+provides = ["memtester"]
 depends_on = []
 
 [maturity]
-status = "Scaffold"
-test_evidence = "Compiles and passes AAA unit tests"
-next_milestone = "Hardware and runtime integration"
+status = "Working"
+test_evidence = "4 integration tests; 8/8 pattern tests pass on live buffer"
+next_milestone = "mlock/hugepages, byte-level (non-u64) patterns, upstream test parity"

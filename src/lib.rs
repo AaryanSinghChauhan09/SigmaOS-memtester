@@ -154,12 +154,7 @@ pub fn run_tests(buf: &mut [u64]) -> Vec<TestResult> {
     let mut results = Vec::new();
 
     // stuck address: all-ones then all-zeros
-    results.push(run_pattern(
-        "stuckaddr",
-        buf,
-        |_| u64::MAX,
-        |_, _| 0,
-    ));
+    results.push(run_pattern("stuckaddr", buf, |_| u64::MAX, |_, _| 0));
 
     // incremental walk (walking ones / walking zeros alternation)
     results.push(run_pattern(

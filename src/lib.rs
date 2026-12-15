@@ -68,7 +68,7 @@ impl Rng {
     }
 
     /// Next xorshift64 value.
-    pub fn next(&mut self) -> u64 {
+    pub fn next_u64(&mut self) -> u64 {
         let mut x = self.0;
         x ^= x << 13;
         x ^= x >> 7;
@@ -151,10 +151,8 @@ fn run_pattern(
 /// Run all pattern tests once over `buf`.
 pub fn run_tests(buf: &mut [u64]) -> Vec<TestResult> {
     let mut rng = Rng::new(0x9e3779b97f4a7c15);
-    let mut results = Vec::new();
-
     // stuck address: all-ones then all-zeros
-    results.push(run_pattern("stuckaddr", buf, |_| u64::MAX, |_, _| 0));
+    let mut results = vec![run_pattern("stuckaddr", buf, |_| u64::MAX, |_, _| 0)];
 
     // incremental walk (walking ones / walking zeros alternation)
     results.push(run_pattern(
@@ -206,8 +204,8 @@ pub fn run_tests(buf: &mut [u64]) -> Vec<TestResult> {
     let mut seeds = Vec::with_capacity(buf.len());
     let mut xors = Vec::with_capacity(buf.len());
     for _ in 0..buf.len() {
-        seeds.push(rng.next());
-        xors.push(rng.next());
+        seeds.push(rng.next_u64());
+        xors.push(rng.next_u64());
     }
     results.push(run_pattern(
         "random",

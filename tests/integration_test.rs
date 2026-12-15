@@ -40,6 +40,6 @@ fn rng_is_deterministic() {
     let mut a = mt::Rng::new(42);
     let mut b = mt::Rng::new(42);
     for _ in 0..100 {
-        assert_eq!(a.next(), b.next());
+        assert_eq!(a.next_u64(), b.next_u64());
     }
 }

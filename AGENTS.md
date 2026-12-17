@@ -24,3 +24,7 @@ cargo fmt --check
   the buffer and runs 8 pattern tests (stuckaddr, incremental, xor, sub,
   mul, div, mod, random) with write/verify/write/verify passes.
 - Failures report word offset + expected/actual hex, like upstream.
+
+## Repository Skill
+
+- Read `.agents/skills/sigmaos-memtester-maintenance/SKILL.md` before changing code, tests, manifests, or documentation.

@@ -1,6 +1,6 @@
 ---
 name: sigmaos-memtester-maintenance
-description: Maintain SigmaOS-memtester (system): memtester(8)-compatible memory test
+description: "Maintain SigmaOS-memtester (system): memtester(8)-compatible memory test"
 ---
 
 # SigmaOS-memtester Maintenance & Parity Skill

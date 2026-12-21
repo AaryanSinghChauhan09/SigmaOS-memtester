@@ -8,7 +8,7 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 
 - **Component:** SigmaOS-memtester
 - **Description:** memtester(8)-compatible memory test
-- **Implementation:** Rust crate — 2 source file(s), ~319 LOC
+- **Implementation:** Rust — 3 source file(s), ~364 LOC + 1 shell script(s), ~8 LOC
 - **Language:** rust · **Maturity:** Working
 - **Tests:** `tests/` present · **CI workflows:** 3
 - **Last commit:** docs(contributing): replace stub with fleet-standard guide (2026-12-21)

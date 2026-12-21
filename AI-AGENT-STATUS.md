@@ -11,8 +11,8 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 - **Implementation:** Rust — 3 source file(s), ~364 LOC + 1 shell script(s), ~8 LOC
 - **Language:** rust · **Maturity:** Working
 - **Tests:** `tests/` present · **CI workflows:** 3
-- **Last commit:** docs(contributing): replace stub with fleet-standard guide (2026-12-21)
-- **Working tree:** clean
+- **Last commit:** docs: refresh STATUS.md what's-next + skill maturity + generated snapshots (2026-12-21)
+- **Working tree:** 1 uncommitted change(s)
 
 ## Connection status
 
@@ -22,6 +22,15 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 - **Interconnect:** `tools-sigmaos.sh` present
 - **Provides:** memtester
 - **Depends on:** —
+
+## What's next
+
+- **Declared maturity:** `Working`
+- **Next milestone:** mlock/hugepages, byte-level (non-u64) patterns, upstream test parity
+- **Test evidence:** 4 integration tests; 8/8 pattern tests pass on live buffer
+- Declared next milestone: mlock/hugepages, byte-level (non-u64) patterns, upstream test parity
+- Verify declared maturity against `cargo test` evidence in STATUS.md; close any gap before claiming a higher tier.
+- Agent entry points: `AGENTS.md` (rules), `STATUS.md` (current state + fleet connections), `COMPONENT.toml` (contract), `wiki/` (full docs).
 
 ## AI agent rules for future development
 

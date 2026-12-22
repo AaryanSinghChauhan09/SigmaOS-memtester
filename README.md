@@ -6,7 +6,7 @@ memtester(8)-compatible memory test
 - **Engine:** memtester
 - **Tier:** 2
 - **Language:** Rust
-- **Provides:** component
+- **Provides:** `memtester`
 
 Part of the [SigmaOS](https://github.com/AaryanSinghChauhan09/SigmaOS)
 multi-repository component ecosystem.

@@ -15,7 +15,7 @@
 
 ## Contract
 
-- Provides:  memtester
+- Provides:  `memtester`
 - Depends on:  
 - Interconnect hook: `tools-sigmaos.sh`
 

@@ -12,6 +12,6 @@ provides = ["memtester"]
 depends_on = []
 
 [maturity]
-status = "Working"
+status = "Implemented"
 test_evidence = "4 integration tests; 8/8 pattern tests pass on live buffer"
 next_milestone = "mlock/hugepages, byte-level (non-u64) patterns, upstream test parity"

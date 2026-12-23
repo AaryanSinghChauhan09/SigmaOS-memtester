@@ -29,6 +29,12 @@ This component declares its interface in `COMPONENT.toml`:
 
 GPL-3.0-or-later — see [LICENSE](LICENSE).
 
+## What's next
+
+- Declared next milestone: mlock/hugepages, byte-level (non-u64) patterns, upstream test parity
+- Verify declared maturity against `cargo test` evidence in STATUS.md; close any gap before claiming a higher tier.
+- Agent entry points: `AGENTS.md` (rules), `STATUS.md` (current state + fleet connections), `COMPONENT.toml` (contract), `wiki/` (full docs).
+
 ## See Also
 
 - [SigmaOS](https://github.com/AaryanSinghChauhan09/SigmaOS) — fleet connector & registry

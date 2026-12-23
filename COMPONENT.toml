@@ -8,7 +8,7 @@ description = "memtester(8)-compatible memory test"
 upstream = []
 
 [contract]
-provides = ["memtester"]
+provides = ["memtester", "sigmaos-memtester"]
 depends_on = []
 
 [maturity]

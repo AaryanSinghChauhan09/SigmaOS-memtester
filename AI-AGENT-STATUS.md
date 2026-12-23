@@ -9,9 +9,9 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 - **Component:** SigmaOS-memtester
 - **Description:** memtester(8)-compatible memory test
 - **Implementation:** Rust — 3 source file(s), ~364 LOC + 1 shell script(s), ~8 LOC
-- **Language:** rust · **Maturity:** Working
+- **Language:** rust · **Maturity:** Implemented
 - **Tests:** `tests/` present · **CI workflows:** 3
-- **Last commit:** chore: sync Cargo.toml description from component manifest (2026-12-22)
+- **Last commit:** chore(manifest): sync contract fields, test evidence, language (2026-12-23)
 - **Working tree:** clean
 
 ## Connection status
@@ -20,16 +20,16 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 - **Unpushed commits:** 0
 - **Registry:** declared in COMPONENTS.toml
 - **Interconnect:** `tools-sigmaos.sh` present
-- **Provides:** memtester
+- **Provides:** memtester, sigmaos-memtester
 - **Depends on:** —
 
 ## What's next
 
-- **Declared maturity:** `Working`
+- **Declared maturity:** `Implemented`
 - **Next milestone:** mlock/hugepages, byte-level (non-u64) patterns, upstream test parity
 - **Test evidence:** 4 integration tests; 8/8 pattern tests pass on live buffer
 - Declared next milestone: mlock/hugepages, byte-level (non-u64) patterns, upstream test parity
-- Verify declared maturity against `cargo test` evidence in STATUS.md; close any gap before claiming a higher tier.
+- Harden edge cases, extend differential tests against the reference behavior, and wire the component into the ISO image / dependent suites.
 - Agent entry points: `AGENTS.md` (rules), `STATUS.md` (current state + fleet connections), `COMPONENT.toml` (contract), `wiki/` (full docs).
 
 ## AI agent rules for future development

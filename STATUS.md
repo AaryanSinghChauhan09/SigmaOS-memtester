@@ -34,11 +34,11 @@ GPL-3.0-or-later, SigmaOS identity, no upstream references, fail-fast, secure de
 
 ## What's next
 
-- **Declared maturity:** `Working`
+- **Declared maturity:** `Implemented`
 - **Next milestone:** mlock/hugepages, byte-level (non-u64) patterns, upstream test parity
 - **Test evidence:** 4 integration tests; 8/8 pattern tests pass on live buffer
 - Declared next milestone: mlock/hugepages, byte-level (non-u64) patterns, upstream test parity
-- Verify declared maturity against `cargo test` evidence in STATUS.md; close any gap before claiming a higher tier.
+- Harden edge cases, extend differential tests against the reference behavior, and wire the component into the ISO image / dependent suites.
 - Agent entry points: `AGENTS.md` (rules), `STATUS.md` (current state + fleet connections), `COMPONENT.toml` (contract), `wiki/` (full docs).
 
 <!-- sigmaos-whats-next:end -->

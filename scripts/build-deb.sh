@@ -89,7 +89,7 @@ Section: utils
 Priority: optional
 Depends: libc6
 Description: memtester(8)-compatible memory test
- memtester(8)-compatible memory test
+ SigmaOS component: memtester(8)-compatible memory test
 CTL
 
 PKG_DESC="$(sed -n 's/^Description: //p' "${STAGE}/DEBIAN/control" | head -1)"

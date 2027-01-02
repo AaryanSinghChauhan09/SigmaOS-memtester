@@ -1,6 +1,7 @@
 ## SigmaOS-memtester
 
 - [Home](Home.md)
+- [Development-Plan](Development-Plan.md) — SigmaOS-memtester — Development Plan
 - [memtester_Wiki](memtester_Wiki.md) — SigmaOS-memtester Component Wiki
 
 ## Fleet
